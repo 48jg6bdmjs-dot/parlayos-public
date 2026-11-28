@@ -1,8 +1,8 @@
 {
   "status": "collecting_prospective_evidence",
-  "updated": "2026-11-28T15:05:07.172562+00:00",
-  "captured_games": 1375,
-  "verified_settled_games": 1221,
+  "updated": "2026-11-28T23:23:54.393728+00:00",
+  "captured_games": 1376,
+  "verified_settled_games": 1226,
   "model_scores": [
     {
       "sport": "MLB",
@@ -1051,10 +1051,10 @@
       "sport": "SOC",
       "model": "season_stats",
       "version": "league-goals-1.0.0",
-      "n": 65,
+      "n": 70,
       "outcome_type": "three_way_90_minutes",
-      "brier": 0.5788382572313955,
-      "log_loss": 0.9745644795004939,
+      "brier": 0.5885889783528123,
+      "log_loss": 0.9875224310775667,
       "accuracy": 0.6,
       "uniform_baseline_brier": 0.6666666666666666,
       "uniform_baseline_log_loss": 1.0986122886681098,
@@ -1064,10 +1064,10 @@
       "sport": "SOC",
       "model": "final_combined",
       "version": "league-goals-1.0.0",
-      "n": 65,
+      "n": 70,
       "outcome_type": "three_way_90_minutes",
-      "brier": 0.5788382572313955,
-      "log_loss": 0.9745644795004939,
+      "brier": 0.5885889783528123,
+      "log_loss": 0.9875224310775667,
       "accuracy": 0.6,
       "uniform_baseline_brier": 0.6666666666666666,
       "uniform_baseline_log_loss": 1.0986122886681098,
@@ -2707,7 +2707,7 @@
   ],
   "model_lab": {
     "schema_version": 1,
-    "as_of": "2026-11-28T15:05:07.172578+00:00",
+    "as_of": "2026-11-28T23:23:54.393760+00:00",
     "market": "moneyline",
     "confident_threshold": 0.65,
     "sports": [
@@ -3329,31 +3329,31 @@
           "season_stats": "league-goals-1.0.0",
           "final_combined": "league-goals-1.0.0"
         },
-        "verified_games": 65,
-        "matched_games": 65,
+        "verified_games": 70,
+        "matched_games": 70,
         "excluded_from_comparison": 0,
         "coverage": {
-          "season_stats": 65,
-          "final_combined": 65
+          "season_stats": 70,
+          "final_combined": 70
         },
         "first_start": "2026-09-12T13:30:00+00:00",
-        "last_start": "2026-11-27T19:30:00+00:00",
+        "last_start": "2026-11-28T17:30:00+00:00",
         "scores": [
           {
             "model": "final_combined",
             "version": "league-goals-1.0.0",
-            "n": 65,
-            "correct": 39,
+            "n": 70,
+            "correct": 42,
             "accuracy": 0.6,
-            "brier": 0.5788382572313955,
-            "log_loss": 0.9745644795004939,
+            "brier": 0.5885889783528123,
+            "log_loss": 0.9875224310775667,
             "reliability": [
               {
                 "lower": 0,
                 "upper": 0.5,
-                "n": 29,
-                "mean_probability": 0.43271762339613806,
-                "observed_win_rate": 0.5172413793103449
+                "n": 31,
+                "mean_probability": 0.43209681199887096,
+                "observed_win_rate": 0.5483870967741935
               },
               {
                 "lower": 0.5,
@@ -3365,16 +3365,16 @@
               {
                 "lower": 0.6,
                 "upper": 0.7,
-                "n": 13,
-                "mean_probability": 0.6425186342589728,
-                "observed_win_rate": 0.6153846153846154
+                "n": 15,
+                "mean_probability": 0.637052481270408,
+                "observed_win_rate": 0.6
               },
               {
                 "lower": 0.7,
                 "upper": 0.8,
-                "n": 3,
-                "mean_probability": 0.7154410481352005,
-                "observed_win_rate": 0.6666666666666666
+                "n": 4,
+                "mean_probability": 0.7201723696462299,
+                "observed_win_rate": 0.5
               },
               {
                 "lower": 0.8,
@@ -3384,8 +3384,8 @@
                 "observed_win_rate": 0.5
               }
             ],
-            "confident_games": 11,
-            "confident_misses": 4,
+            "confident_games": 12,
+            "confident_misses": 5,
             "miss_examples": [
               {
                 "event_id": "83237",
@@ -3397,21 +3397,21 @@
                 "actual_winner": "Draw"
               },
               {
+                "event_id": "83251",
+                "away": "FC Bayern M\u00fcnchen",
+                "home": "Hamburger SV",
+                "start_at": "2026-11-28T14:30:00+00:00",
+                "selection": "FC Bayern M\u00fcnchen",
+                "probability": 0.7343663341793182,
+                "actual_winner": "Draw"
+              },
+              {
                 "event_id": "83192",
                 "away": "SV Werder Bremen",
                 "home": "Borussia Dortmund",
                 "start_at": "2026-10-09T18:30:00+00:00",
                 "selection": "Borussia Dortmund",
                 "probability": 0.725009992208571,
-                "actual_winner": "Draw"
-              },
-              {
-                "event_id": "83196",
-                "away": "FC Bayern M\u00fcnchen",
-                "home": "FC Augsburg",
-                "start_at": "2026-10-10T13:30:00+00:00",
-                "selection": "FC Bayern M\u00fcnchen",
-                "probability": 0.6815886357565784,
                 "actual_winner": "Draw"
               }
             ]
@@ -3419,18 +3419,18 @@
           {
             "model": "season_stats",
             "version": "league-goals-1.0.0",
-            "n": 65,
-            "correct": 39,
+            "n": 70,
+            "correct": 42,
             "accuracy": 0.6,
-            "brier": 0.5788382572313955,
-            "log_loss": 0.9745644795004939,
+            "brier": 0.5885889783528123,
+            "log_loss": 0.9875224310775667,
             "reliability": [
               {
                 "lower": 0,
                 "upper": 0.5,
-                "n": 29,
-                "mean_probability": 0.43271762339613806,
-                "observed_win_rate": 0.5172413793103449
+                "n": 31,
+                "mean_probability": 0.43209681199887096,
+                "observed_win_rate": 0.5483870967741935
               },
               {
                 "lower": 0.5,
@@ -3442,16 +3442,16 @@
               {
                 "lower": 0.6,
                 "upper": 0.7,
-                "n": 13,
-                "mean_probability": 0.6425186342589728,
-                "observed_win_rate": 0.6153846153846154
+                "n": 15,
+                "mean_probability": 0.637052481270408,
+                "observed_win_rate": 0.6
               },
               {
                 "lower": 0.7,
                 "upper": 0.8,
-                "n": 3,
-                "mean_probability": 0.7154410481352005,
-                "observed_win_rate": 0.6666666666666666
+                "n": 4,
+                "mean_probability": 0.7201723696462299,
+                "observed_win_rate": 0.5
               },
               {
                 "lower": 0.8,
@@ -3461,8 +3461,8 @@
                 "observed_win_rate": 0.5
               }
             ],
-            "confident_games": 11,
-            "confident_misses": 4,
+            "confident_games": 12,
+            "confident_misses": 5,
             "miss_examples": [
               {
                 "event_id": "83237",
@@ -3474,21 +3474,21 @@
                 "actual_winner": "Draw"
               },
               {
+                "event_id": "83251",
+                "away": "FC Bayern M\u00fcnchen",
+                "home": "Hamburger SV",
+                "start_at": "2026-11-28T14:30:00+00:00",
+                "selection": "FC Bayern M\u00fcnchen",
+                "probability": 0.7343663341793182,
+                "actual_winner": "Draw"
+              },
+              {
                 "event_id": "83192",
                 "away": "SV Werder Bremen",
                 "home": "Borussia Dortmund",
                 "start_at": "2026-10-09T18:30:00+00:00",
                 "selection": "Borussia Dortmund",
                 "probability": 0.725009992208571,
-                "actual_winner": "Draw"
-              },
-              {
-                "event_id": "83196",
-                "away": "FC Bayern M\u00fcnchen",
-                "home": "FC Augsburg",
-                "start_at": "2026-10-10T13:30:00+00:00",
-                "selection": "FC Bayern M\u00fcnchen",
-                "probability": 0.6815886357565784,
                 "actual_winner": "Draw"
               }
             ]
@@ -3660,7 +3660,7 @@
   "probability_calibration": {
     "version": "winner-calibration-1",
     "market": "moneyline",
-    "as_of": "2026-11-28T15:05:07.172562+00:00",
+    "as_of": "2026-11-28T23:23:54.393728+00:00",
     "training_games_required": 100,
     "evaluation_games_required": 100,
     "evaluation_days_required": 20,
@@ -4026,7 +4026,7 @@
         "source_version": "league-goals-1.0.0",
         "status_at_last_capture": "collecting_training_data",
         "active_at_last_capture": false,
-        "training_games": 65,
+        "training_games": 70,
         "evidence": {
           "evaluation_games": 0,
           "evaluation_days": 0,
@@ -4041,7 +4041,7 @@
         "source_version": "league-goals-1.0.0",
         "status_at_last_capture": "collecting_training_data",
         "active_at_last_capture": false,
-        "training_games": 65,
+        "training_games": 70,
         "evidence": {
           "evaluation_games": 0,
           "evaluation_days": 0,
