@@ -1,7 +1,7 @@
 {
   "version": "league-sources-v6",
   "sport": "SOC",
-  "updated": "2026-12-11T08:54:43.154273+00:00",
+  "updated": "2026-12-12T05:09:35.020611+00:00",
   "source": "OpenLigaDB",
   "status": "ok",
   "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
@@ -12,737 +12,9 @@
     "license_url": "https://opendatacommons.org/licenses/odbl/1-0/"
   },
   "coverage": "Bundesliga only. Other Soccer leagues are not covered by this feed.",
-  "schedule_start": "2026-12-11",
-  "schedule_end": "2026-12-17",
+  "schedule_start": "2026-12-12",
+  "schedule_end": "2026-12-18",
   "games": [
-    {
-      "id": "soc_openligadb_83269",
-      "event_id": "83269",
-      "provider": "openligadb",
-      "sport": "SOC",
-      "league": "Bundesliga",
-      "league_id": "bl1",
-      "season": 2026,
-      "source": "OpenLigaDB",
-      "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "attribution": {
-        "name": "OpenLigaDB",
-        "url": "https://www.openligadb.de/",
-        "license": "ODbL-1.0",
-        "license_url": "https://opendatacommons.org/licenses/odbl/1-0/"
-      },
-      "startAt": "2026-12-11T19:30:00+00:00",
-      "date": "2026-12-11",
-      "generated_at": "2026-12-11T08:54:41.676676+00:00",
-      "completed": false,
-      "state": "pre",
-      "status": "Scheduled",
-      "markets": {},
-      "stats": {
-        "home": {
-          "games": 29.0,
-          "goals_for": 32.0,
-          "goals_against": 52.0,
-          "current_games": 12,
-          "prior_games": 34,
-          "season": 2026,
-          "source": "OpenLigaDB",
-          "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 1.22315418867143,
-          "conceding_rate": 1.7636947292119707
-        },
-        "away": {
-          "games": 12.0,
-          "goals_for": 6.0,
-          "goals_against": 20.0,
-          "current_games": 12,
-          "prior_games": 0,
-          "season": 2026,
-          "source": "OpenLigaDB",
-          "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 0.9628352490421456,
-          "conceding_rate": 1.6628352490421456
-        }
-      },
-      "model_assumptions": [
-        "Season goal-rate baseline; no injury or confirmed lineup adjustment",
-        "Previous season weighted 0.5; team rates shrunk by eight league-average games"
-      ],
-      "home": "Hamburger SV",
-      "home_abbr": "HSV",
-      "home_team": {
-        "id": "100",
-        "name": "Hamburger SV"
-      },
-      "away": "FC Schalke 04",
-      "away_abbr": "S04",
-      "away_team": {
-        "id": "9",
-        "name": "FC Schalke 04"
-      },
-      "data_quality": {
-        "status": "validated_inputs",
-        "prediction_available": true
-      },
-      "models": {
-        "monte_carlo": {
-          "model_id": "monte_carlo",
-          "model_name": "Monte Carlo",
-          "model_version": "league-goals-1.0.0",
-          "sport": "SOC",
-          "status": "unavailable",
-          "reason": "This model has no validated implementation for these league inputs",
-          "markets": {
-            "ml": {
-              "model_id": "monte_carlo",
-              "model_name": "Monte Carlo",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "ml",
-              "status": "unavailable",
-              "reason": "This model has no validated implementation for these league inputs",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            },
-            "ou": {
-              "model_id": "monte_carlo",
-              "model_name": "Monte Carlo",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "ou",
-              "status": "unavailable",
-              "reason": "This model has no validated implementation for these league inputs",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            },
-            "k": {
-              "model_id": "monte_carlo",
-              "model_name": "Monte Carlo",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "k",
-              "status": "unavailable",
-              "reason": "This model has no validated implementation for these league inputs",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            }
-          }
-        },
-        "zips": {
-          "model_id": "zips",
-          "model_name": "ZiPS",
-          "model_version": "league-goals-1.0.0",
-          "sport": "SOC",
-          "status": "unavailable",
-          "reason": "This model is MLB-only",
-          "markets": {
-            "ml": {
-              "model_id": "zips",
-              "model_name": "ZiPS",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "ml",
-              "status": "unavailable",
-              "reason": "This model is MLB-only",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            },
-            "ou": {
-              "model_id": "zips",
-              "model_name": "ZiPS",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "ou",
-              "status": "unavailable",
-              "reason": "This model is MLB-only",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            },
-            "k": {
-              "model_id": "zips",
-              "model_name": "ZiPS",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "k",
-              "status": "unavailable",
-              "reason": "This model is MLB-only",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            }
-          }
-        },
-        "steamer": {
-          "model_id": "steamer",
-          "model_name": "Steamer",
-          "model_version": "league-goals-1.0.0",
-          "sport": "SOC",
-          "status": "unavailable",
-          "reason": "This model is MLB-only",
-          "markets": {
-            "ml": {
-              "model_id": "steamer",
-              "model_name": "Steamer",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "ml",
-              "status": "unavailable",
-              "reason": "This model is MLB-only",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            },
-            "ou": {
-              "model_id": "steamer",
-              "model_name": "Steamer",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "ou",
-              "status": "unavailable",
-              "reason": "This model is MLB-only",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            },
-            "k": {
-              "model_id": "steamer",
-              "model_name": "Steamer",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "k",
-              "status": "unavailable",
-              "reason": "This model is MLB-only",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            }
-          }
-        },
-        "my_chd": {
-          "model_id": "my_chd",
-          "model_name": "My CHD",
-          "model_version": "league-goals-1.0.0",
-          "sport": "SOC",
-          "status": "unavailable",
-          "reason": "This model has no validated implementation for these league inputs",
-          "markets": {
-            "ml": {
-              "model_id": "my_chd",
-              "model_name": "My CHD",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "ml",
-              "status": "unavailable",
-              "reason": "This model has no validated implementation for these league inputs",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            },
-            "ou": {
-              "model_id": "my_chd",
-              "model_name": "My CHD",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "ou",
-              "status": "unavailable",
-              "reason": "This model has no validated implementation for these league inputs",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            },
-            "k": {
-              "model_id": "my_chd",
-              "model_name": "My CHD",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "k",
-              "status": "unavailable",
-              "reason": "This model has no validated implementation for these league inputs",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            }
-          }
-        },
-        "season_stats": {
-          "model_id": "season_stats",
-          "model_name": "Season Stats",
-          "model_version": "league-goals-1.0.0",
-          "sport": "SOC",
-          "status": "available",
-          "reason": null,
-          "markets": {
-            "ml": {
-              "model_id": "season_stats",
-              "model_name": "Season Stats",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "ml",
-              "status": "available",
-              "reason": null,
-              "selection": "Hamburger SV",
-              "probability": 0.49578153187175117,
-              "pA": 0.23240448584589068,
-              "pB": 0.49578153187175117,
-              "pDraw": 0.2718139822823582,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
-              "outcomes": {
-                "away": 0.23240448584589068,
-                "draw": 0.2718139822823582,
-                "home": 0.49578153187175117
-              },
-              "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
-              "calibration_status": "unvalidated",
-              "implementation_type": "internal_baseline",
-              "methodology": "Independent Poisson scoring from measured team/goalie season inputs; uncalibrated baseline",
-              "inputs": {
-                "source_models": [
-                  "season_stats"
-                ],
-                "family_count": 1,
-                "market_available": false,
-                "combination": "Single independent family; no consensus uplift",
-                "away_mean": 0.8719498367253503,
-                "home_mean": 1.410441576734539
-              },
-              "calibration": {
-                "version": "winner-calibration-1",
-                "signature": "42d9f10704fabe126101",
-                "source_version": "league-goals-1.0.0",
-                "market": "ml",
-                "raw_probabilities": [
-                  0.49578153187175117,
-                  0.23240448584589068,
-                  0.2718139822823582
-                ],
-                "candidate_probabilities": null,
-                "active": false,
-                "status": "collecting_training_data",
-                "training_games": 82,
-                "required_training_games": 100,
-                "trained_through": "2026-12-06T23:57:24.802636+00:00"
-              }
-            },
-            "ou": {
-              "model_id": "season_stats",
-              "model_name": "Season Stats",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "ou",
-              "status": "unavailable",
-              "reason": "A verified bookmaker line is required for a market selection",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            },
-            "k": {
-              "model_id": "season_stats",
-              "model_name": "Season Stats",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "k",
-              "status": "unavailable",
-              "reason": "A verified bookmaker line is required for a market selection",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            }
-          }
-        },
-        "chd_master_predictor": {
-          "model_id": "chd_master_predictor",
-          "model_name": "CHD Master Predictor",
-          "model_version": "league-goals-1.0.0",
-          "sport": "SOC",
-          "status": "unavailable",
-          "reason": "This model has no validated implementation for these league inputs",
-          "markets": {
-            "ml": {
-              "model_id": "chd_master_predictor",
-              "model_name": "CHD Master Predictor",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "ml",
-              "status": "unavailable",
-              "reason": "This model has no validated implementation for these league inputs",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            },
-            "ou": {
-              "model_id": "chd_master_predictor",
-              "model_name": "CHD Master Predictor",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "ou",
-              "status": "unavailable",
-              "reason": "This model has no validated implementation for these league inputs",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            },
-            "k": {
-              "model_id": "chd_master_predictor",
-              "model_name": "CHD Master Predictor",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "k",
-              "status": "unavailable",
-              "reason": "This model has no validated implementation for these league inputs",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            }
-          }
-        },
-        "final_combined": {
-          "model_id": "final_combined",
-          "model_name": "Final Combined All Models",
-          "model_version": "league-goals-1.0.0",
-          "sport": "SOC",
-          "status": "available",
-          "reason": null,
-          "markets": {
-            "ml": {
-              "model_id": "final_combined",
-              "model_name": "Final Combined All Models",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "ml",
-              "status": "available",
-              "reason": null,
-              "selection": "Hamburger SV",
-              "probability": 0.49578153187175117,
-              "pA": 0.23240448584589068,
-              "pB": 0.49578153187175117,
-              "pDraw": 0.2718139822823582,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
-              "outcomes": {
-                "away": 0.23240448584589068,
-                "draw": 0.2718139822823582,
-                "home": 0.49578153187175117
-              },
-              "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
-              "calibration_status": "unvalidated",
-              "implementation_type": "internal_ensemble",
-              "methodology": "Independent Poisson scoring from measured team/goalie season inputs; uncalibrated baseline",
-              "inputs": {
-                "source_models": [
-                  "season_stats"
-                ],
-                "family_count": 1,
-                "market_available": false,
-                "combination": "Single independent family; no consensus uplift",
-                "away_mean": 0.8719498367253503,
-                "home_mean": 1.410441576734539
-              },
-              "calibration": {
-                "version": "winner-calibration-1",
-                "signature": "3b0c8c96b937e5e45b92",
-                "source_version": "league-goals-1.0.0",
-                "market": "ml",
-                "raw_probabilities": [
-                  0.49578153187175117,
-                  0.23240448584589068,
-                  0.2718139822823582
-                ],
-                "candidate_probabilities": null,
-                "active": false,
-                "status": "collecting_training_data",
-                "training_games": 82,
-                "required_training_games": 100,
-                "trained_through": "2026-12-06T23:57:24.802636+00:00"
-              }
-            },
-            "ou": {
-              "model_id": "final_combined",
-              "model_name": "Final Combined All Models",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "ou",
-              "status": "unavailable",
-              "reason": "A verified bookmaker line is required for a market selection",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            },
-            "k": {
-              "model_id": "final_combined",
-              "model_name": "Final Combined All Models",
-              "model_version": "league-goals-1.0.0",
-              "sport": "SOC",
-              "market": "k",
-              "status": "unavailable",
-              "reason": "A verified bookmaker line is required for a market selection",
-              "selection": null,
-              "probability": null,
-              "pA": null,
-              "pB": null,
-              "pDraw": null,
-              "confidence": null,
-              "odds": null,
-              "line": null,
-              "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
-            }
-          }
-        }
-      },
-      "ensemble": {
-        "model_id": "final_combined",
-        "model_name": "Final Combined All Models",
-        "model_version": "league-goals-1.0.0",
-        "sport": "SOC",
-        "status": "available",
-        "reason": null,
-        "markets": {
-          "ml": {
-            "model_id": "final_combined",
-            "model_name": "Final Combined All Models",
-            "model_version": "league-goals-1.0.0",
-            "sport": "SOC",
-            "market": "ml",
-            "status": "available",
-            "reason": null,
-            "selection": "Hamburger SV",
-            "probability": 0.49578153187175117,
-            "pA": 0.23240448584589068,
-            "pB": 0.49578153187175117,
-            "pDraw": 0.2718139822823582,
-            "confidence": null,
-            "odds": null,
-            "line": null,
-            "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00",
-            "outcomes": {
-              "away": 0.23240448584589068,
-              "draw": 0.2718139822823582,
-              "home": 0.49578153187175117
-            },
-            "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
-            "calibration_status": "unvalidated",
-            "implementation_type": "internal_ensemble",
-            "methodology": "Independent Poisson scoring from measured team/goalie season inputs; uncalibrated baseline",
-            "inputs": {
-              "source_models": [
-                "season_stats"
-              ],
-              "family_count": 1,
-              "market_available": false,
-              "combination": "Single independent family; no consensus uplift",
-              "away_mean": 0.8719498367253503,
-              "home_mean": 1.410441576734539
-            },
-            "calibration": {
-              "version": "winner-calibration-1",
-              "signature": "3b0c8c96b937e5e45b92",
-              "source_version": "league-goals-1.0.0",
-              "market": "ml",
-              "raw_probabilities": [
-                0.49578153187175117,
-                0.23240448584589068,
-                0.2718139822823582
-              ],
-              "candidate_probabilities": null,
-              "active": false,
-              "status": "collecting_training_data",
-              "training_games": 82,
-              "required_training_games": 100,
-              "trained_through": "2026-12-06T23:57:24.802636+00:00"
-            }
-          },
-          "ou": {
-            "model_id": "final_combined",
-            "model_name": "Final Combined All Models",
-            "model_version": "league-goals-1.0.0",
-            "sport": "SOC",
-            "market": "ou",
-            "status": "unavailable",
-            "reason": "A verified bookmaker line is required for a market selection",
-            "selection": null,
-            "probability": null,
-            "pA": null,
-            "pB": null,
-            "pDraw": null,
-            "confidence": null,
-            "odds": null,
-            "line": null,
-            "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
-          },
-          "k": {
-            "model_id": "final_combined",
-            "model_name": "Final Combined All Models",
-            "model_version": "league-goals-1.0.0",
-            "sport": "SOC",
-            "market": "k",
-            "status": "unavailable",
-            "reason": "A verified bookmaker line is required for a market selection",
-            "selection": null,
-            "probability": null,
-            "pA": null,
-            "pB": null,
-            "pDraw": null,
-            "confidence": null,
-            "odds": null,
-            "line": null,
-            "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
-          }
-        }
-      },
-      "score_distribution": {
-        "type": "independent_poisson",
-        "away_mean": 0.8719498367253503,
-        "home_mean": 1.410441576734539,
-        "scope": "90 minutes plus stoppage time; three outcomes including draw",
-        "model_ids": [
-          "season_stats",
-          "final_combined"
-        ],
-        "calibration_status": "unvalidated",
-        "note": "Season baseline; injuries and confirmed lineups are not modeled. No bookmaker line supplied."
-      }
-    },
     {
       "id": "soc_openligadb_83264",
       "event_id": "83264",
@@ -761,7 +33,7 @@
       },
       "startAt": "2026-12-12T14:30:00+00:00",
       "date": "2026-12-12",
-      "generated_at": "2026-12-11T08:54:41.676676+00:00",
+      "generated_at": "2026-12-12T05:09:32.732863+00:00",
       "completed": false,
       "state": "pre",
       "status": "Scheduled",
@@ -776,8 +48,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 1.8177487832660246,
-          "conceding_rate": 1.0609920265092678
+          "scoring_rate": 1.8180317722302455,
+          "conceding_rate": 1.061275015473489
         },
         "away": {
           "games": 29.0,
@@ -788,8 +60,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 1.750181215698457,
-          "conceding_rate": 1.750181215698457
+          "scoring_rate": 1.7504642046626777,
+          "conceding_rate": 1.7504642046626777
         }
       },
       "model_assumptions": [
@@ -838,7 +110,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "monte_carlo",
@@ -857,7 +129,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "monte_carlo",
@@ -876,7 +148,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -905,7 +177,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "zips",
@@ -924,7 +196,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "zips",
@@ -943,7 +215,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -972,7 +244,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "steamer",
@@ -991,7 +263,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "steamer",
@@ -1010,7 +282,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -1039,7 +311,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "my_chd",
@@ -1058,7 +330,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "my_chd",
@@ -1077,7 +349,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -1098,19 +370,19 @@
               "status": "available",
               "reason": null,
               "selection": "Borussia Dortmund",
-              "probability": 0.6582360855787484,
-              "pA": 0.15055592670839552,
-              "pB": 0.6582360855787484,
-              "pDraw": 0.19120798771285585,
+              "probability": 0.6562370808429578,
+              "pA": 0.15181692474881395,
+              "pB": 0.6562370808429578,
+              "pDraw": 0.19194599440822802,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.15055592670839552,
-                "draw": 0.19120798771285585,
-                "home": 0.6582360855787484
+                "away": 0.15181692474881395,
+                "draw": 0.19194599440822802,
+                "home": 0.6562370808429578
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -1123,8 +395,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 0.9534792383581787,
-                "home_mean": 2.206183099931712
+                "away_mean": 0.9564820272460006,
+                "home_mean": 2.199407874139968
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -1132,9 +404,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.6582360855787484,
-                  0.15055592670839552,
-                  0.19120798771285585
+                  0.6562370808429578,
+                  0.15181692474881395,
+                  0.19194599440822802
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -1161,7 +433,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "season_stats",
@@ -1180,7 +452,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -1209,7 +481,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "chd_master_predictor",
@@ -1228,7 +500,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "chd_master_predictor",
@@ -1247,7 +519,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -1268,19 +540,19 @@
               "status": "available",
               "reason": null,
               "selection": "Borussia Dortmund",
-              "probability": 0.6582360855787484,
-              "pA": 0.15055592670839552,
-              "pB": 0.6582360855787484,
-              "pDraw": 0.19120798771285585,
+              "probability": 0.6562370808429578,
+              "pA": 0.15181692474881395,
+              "pB": 0.6562370808429578,
+              "pDraw": 0.19194599440822802,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.15055592670839552,
-                "draw": 0.19120798771285585,
-                "home": 0.6582360855787484
+                "away": 0.15181692474881395,
+                "draw": 0.19194599440822802,
+                "home": 0.6562370808429578
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -1293,8 +565,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 0.9534792383581787,
-                "home_mean": 2.206183099931712
+                "away_mean": 0.9564820272460006,
+                "home_mean": 2.199407874139968
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -1302,9 +574,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.6582360855787484,
-                  0.15055592670839552,
-                  0.19120798771285585
+                  0.6562370808429578,
+                  0.15181692474881395,
+                  0.19194599440822802
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -1331,7 +603,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "final_combined",
@@ -1350,7 +622,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         }
@@ -1372,19 +644,19 @@
             "status": "available",
             "reason": null,
             "selection": "Borussia Dortmund",
-            "probability": 0.6582360855787484,
-            "pA": 0.15055592670839552,
-            "pB": 0.6582360855787484,
-            "pDraw": 0.19120798771285585,
+            "probability": 0.6562370808429578,
+            "pA": 0.15181692474881395,
+            "pB": 0.6562370808429578,
+            "pDraw": 0.19194599440822802,
             "confidence": null,
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00",
+            "timestamp": "2026-12-12T05:09:32.732863+00:00",
             "outcomes": {
-              "away": 0.15055592670839552,
-              "draw": 0.19120798771285585,
-              "home": 0.6582360855787484
+              "away": 0.15181692474881395,
+              "draw": 0.19194599440822802,
+              "home": 0.6562370808429578
             },
             "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
             "calibration_status": "unvalidated",
@@ -1397,8 +669,8 @@
               "family_count": 1,
               "market_available": false,
               "combination": "Single independent family; no consensus uplift",
-              "away_mean": 0.9534792383581787,
-              "home_mean": 2.206183099931712
+              "away_mean": 0.9564820272460006,
+              "home_mean": 2.199407874139968
             },
             "calibration": {
               "version": "winner-calibration-1",
@@ -1406,9 +678,9 @@
               "source_version": "league-goals-1.0.0",
               "market": "ml",
               "raw_probabilities": [
-                0.6582360855787484,
-                0.15055592670839552,
-                0.19120798771285585
+                0.6562370808429578,
+                0.15181692474881395,
+                0.19194599440822802
               ],
               "candidate_probabilities": null,
               "active": false,
@@ -1435,7 +707,7 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           },
           "k": {
             "model_id": "final_combined",
@@ -1454,14 +726,14 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           }
         }
       },
       "score_distribution": {
         "type": "independent_poisson",
-        "away_mean": 0.9534792383581787,
-        "home_mean": 2.206183099931712,
+        "away_mean": 0.9564820272460006,
+        "home_mean": 2.199407874139968,
         "scope": "90 minutes plus stoppage time; three outcomes including draw",
         "model_ids": [
           "season_stats",
@@ -1489,7 +761,7 @@
       },
       "startAt": "2026-12-12T14:30:00+00:00",
       "date": "2026-12-12",
-      "generated_at": "2026-12-11T08:54:41.676676+00:00",
+      "generated_at": "2026-12-12T05:09:32.732863+00:00",
       "completed": false,
       "state": "pre",
       "status": "Scheduled",
@@ -1504,8 +776,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 1.8312622967795382,
-          "conceding_rate": 1.615046080563322
+          "scoring_rate": 1.8315452857437589,
+          "conceding_rate": 1.6153290695275428
         },
         "away": {
           "games": 29.0,
@@ -1516,8 +788,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 1.22315418867143,
-          "conceding_rate": 1.9528839184011597
+          "scoring_rate": 1.223437177635651,
+          "conceding_rate": 1.9531669073653806
         }
       },
       "model_assumptions": [
@@ -1566,7 +838,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "monte_carlo",
@@ -1585,7 +857,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "monte_carlo",
@@ -1604,7 +876,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -1633,7 +905,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "zips",
@@ -1652,7 +924,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "zips",
@@ -1671,7 +943,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -1700,7 +972,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "steamer",
@@ -1719,7 +991,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "steamer",
@@ -1738,7 +1010,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -1767,7 +1039,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "my_chd",
@@ -1786,7 +1058,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "my_chd",
@@ -1805,7 +1077,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -1826,19 +1098,19 @@
               "status": "available",
               "reason": null,
               "selection": "VfB Stuttgart",
-              "probability": 0.693923699206901,
-              "pA": 0.13550123907166303,
-              "pB": 0.693923699206901,
-              "pDraw": 0.17057506172143613,
+              "probability": 0.6919181185976335,
+              "pA": 0.13673307789995878,
+              "pB": 0.6919181185976335,
+              "pDraw": 0.1713488035024073,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.13550123907166303,
-                "draw": 0.17057506172143613,
-                "home": 0.693923699206901
+                "away": 0.13673307789995878,
+                "draw": 0.1713488035024073,
+                "home": 0.6919181185976335
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -1851,8 +1123,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 1.014336906351148,
-                "home_mean": 2.4799998555887144
+                "away_mean": 1.0175091462565666,
+                "home_mean": 2.472339406736228
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -1860,9 +1132,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.693923699206901,
-                  0.13550123907166303,
-                  0.17057506172143613
+                  0.6919181185976335,
+                  0.13673307789995878,
+                  0.1713488035024073
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -1889,7 +1161,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "season_stats",
@@ -1908,7 +1180,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -1937,7 +1209,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "chd_master_predictor",
@@ -1956,7 +1228,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "chd_master_predictor",
@@ -1975,7 +1247,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -1996,19 +1268,19 @@
               "status": "available",
               "reason": null,
               "selection": "VfB Stuttgart",
-              "probability": 0.693923699206901,
-              "pA": 0.13550123907166303,
-              "pB": 0.693923699206901,
-              "pDraw": 0.17057506172143613,
+              "probability": 0.6919181185976335,
+              "pA": 0.13673307789995878,
+              "pB": 0.6919181185976335,
+              "pDraw": 0.1713488035024073,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.13550123907166303,
-                "draw": 0.17057506172143613,
-                "home": 0.693923699206901
+                "away": 0.13673307789995878,
+                "draw": 0.1713488035024073,
+                "home": 0.6919181185976335
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -2021,8 +1293,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 1.014336906351148,
-                "home_mean": 2.4799998555887144
+                "away_mean": 1.0175091462565666,
+                "home_mean": 2.472339406736228
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -2030,9 +1302,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.693923699206901,
-                  0.13550123907166303,
-                  0.17057506172143613
+                  0.6919181185976335,
+                  0.13673307789995878,
+                  0.1713488035024073
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -2059,7 +1331,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "final_combined",
@@ -2078,7 +1350,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         }
@@ -2100,19 +1372,19 @@
             "status": "available",
             "reason": null,
             "selection": "VfB Stuttgart",
-            "probability": 0.693923699206901,
-            "pA": 0.13550123907166303,
-            "pB": 0.693923699206901,
-            "pDraw": 0.17057506172143613,
+            "probability": 0.6919181185976335,
+            "pA": 0.13673307789995878,
+            "pB": 0.6919181185976335,
+            "pDraw": 0.1713488035024073,
             "confidence": null,
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00",
+            "timestamp": "2026-12-12T05:09:32.732863+00:00",
             "outcomes": {
-              "away": 0.13550123907166303,
-              "draw": 0.17057506172143613,
-              "home": 0.693923699206901
+              "away": 0.13673307789995878,
+              "draw": 0.1713488035024073,
+              "home": 0.6919181185976335
             },
             "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
             "calibration_status": "unvalidated",
@@ -2125,8 +1397,8 @@
               "family_count": 1,
               "market_available": false,
               "combination": "Single independent family; no consensus uplift",
-              "away_mean": 1.014336906351148,
-              "home_mean": 2.4799998555887144
+              "away_mean": 1.0175091462565666,
+              "home_mean": 2.472339406736228
             },
             "calibration": {
               "version": "winner-calibration-1",
@@ -2134,9 +1406,9 @@
               "source_version": "league-goals-1.0.0",
               "market": "ml",
               "raw_probabilities": [
-                0.693923699206901,
-                0.13550123907166303,
-                0.17057506172143613
+                0.6919181185976335,
+                0.13673307789995878,
+                0.1713488035024073
               ],
               "candidate_probabilities": null,
               "active": false,
@@ -2163,7 +1435,7 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           },
           "k": {
             "model_id": "final_combined",
@@ -2182,14 +1454,14 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           }
         }
       },
       "score_distribution": {
         "type": "independent_poisson",
-        "away_mean": 1.014336906351148,
-        "home_mean": 2.4799998555887144,
+        "away_mean": 1.0175091462565666,
+        "home_mean": 2.472339406736228,
         "scope": "90 minutes plus stoppage time; three outcomes including draw",
         "model_ids": [
           "season_stats",
@@ -2217,7 +1489,7 @@
       },
       "startAt": "2026-12-12T14:30:00+00:00",
       "date": "2026-12-12",
-      "generated_at": "2026-12-11T08:54:41.676676+00:00",
+      "generated_at": "2026-12-12T05:09:32.732863+00:00",
       "completed": false,
       "state": "pre",
       "status": "Scheduled",
@@ -2232,8 +1504,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 1.4528839184011597,
-          "conceding_rate": 1.669100134617376
+          "scoring_rate": 1.4531669073653808,
+          "conceding_rate": 1.669383123581597
         },
         "away": {
           "games": 29.0,
@@ -2244,8 +1516,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 2.196127161644403,
-          "conceding_rate": 1.5069379724552139
+          "scoring_rate": 2.1964101506086235,
+          "conceding_rate": 1.5072209614194347
         }
       },
       "model_assumptions": [
@@ -2294,7 +1566,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "monte_carlo",
@@ -2313,7 +1585,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "monte_carlo",
@@ -2332,7 +1604,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -2361,7 +1633,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "zips",
@@ -2380,7 +1652,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "zips",
@@ -2399,7 +1671,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -2428,7 +1700,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "steamer",
@@ -2447,7 +1719,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "steamer",
@@ -2466,7 +1738,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -2495,7 +1767,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "my_chd",
@@ -2514,7 +1786,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "my_chd",
@@ -2533,7 +1805,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -2554,19 +1826,19 @@
               "status": "available",
               "reason": null,
               "selection": "RB Leipzig",
-              "probability": 0.46388649189029807,
-              "pA": 0.46388649189029807,
-              "pB": 0.313360557783232,
-              "pDraw": 0.22275295032646977,
+              "probability": 0.4660971365842296,
+              "pA": 0.4660971365842296,
+              "pB": 0.3113976350131988,
+              "pDraw": 0.22250522840257192,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.46388649189029807,
-                "draw": 0.22275295032646977,
-                "home": 0.313360557783232
+                "away": 0.4660971365842296,
+                "draw": 0.22250522840257192,
+                "home": 0.3113976350131988
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -2579,8 +1851,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 1.8821575662079149,
-                "home_mean": 1.5182768345045565
+                "away_mean": 1.887839636755185,
+                "home_mean": 1.5137128479014885
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -2588,9 +1860,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.313360557783232,
-                  0.46388649189029807,
-                  0.22275295032646977
+                  0.3113976350131988,
+                  0.4660971365842296,
+                  0.22250522840257192
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -2617,7 +1889,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "season_stats",
@@ -2636,7 +1908,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -2665,7 +1937,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "chd_master_predictor",
@@ -2684,7 +1956,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "chd_master_predictor",
@@ -2703,7 +1975,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -2724,19 +1996,19 @@
               "status": "available",
               "reason": null,
               "selection": "RB Leipzig",
-              "probability": 0.46388649189029807,
-              "pA": 0.46388649189029807,
-              "pB": 0.313360557783232,
-              "pDraw": 0.22275295032646977,
+              "probability": 0.4660971365842296,
+              "pA": 0.4660971365842296,
+              "pB": 0.3113976350131988,
+              "pDraw": 0.22250522840257192,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.46388649189029807,
-                "draw": 0.22275295032646977,
-                "home": 0.313360557783232
+                "away": 0.4660971365842296,
+                "draw": 0.22250522840257192,
+                "home": 0.3113976350131988
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -2749,8 +2021,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 1.8821575662079149,
-                "home_mean": 1.5182768345045565
+                "away_mean": 1.887839636755185,
+                "home_mean": 1.5137128479014885
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -2758,9 +2030,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.313360557783232,
-                  0.46388649189029807,
-                  0.22275295032646977
+                  0.3113976350131988,
+                  0.4660971365842296,
+                  0.22250522840257192
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -2787,7 +2059,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "final_combined",
@@ -2806,7 +2078,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         }
@@ -2828,19 +2100,19 @@
             "status": "available",
             "reason": null,
             "selection": "RB Leipzig",
-            "probability": 0.46388649189029807,
-            "pA": 0.46388649189029807,
-            "pB": 0.313360557783232,
-            "pDraw": 0.22275295032646977,
+            "probability": 0.4660971365842296,
+            "pA": 0.4660971365842296,
+            "pB": 0.3113976350131988,
+            "pDraw": 0.22250522840257192,
             "confidence": null,
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00",
+            "timestamp": "2026-12-12T05:09:32.732863+00:00",
             "outcomes": {
-              "away": 0.46388649189029807,
-              "draw": 0.22275295032646977,
-              "home": 0.313360557783232
+              "away": 0.4660971365842296,
+              "draw": 0.22250522840257192,
+              "home": 0.3113976350131988
             },
             "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
             "calibration_status": "unvalidated",
@@ -2853,8 +2125,8 @@
               "family_count": 1,
               "market_available": false,
               "combination": "Single independent family; no consensus uplift",
-              "away_mean": 1.8821575662079149,
-              "home_mean": 1.5182768345045565
+              "away_mean": 1.887839636755185,
+              "home_mean": 1.5137128479014885
             },
             "calibration": {
               "version": "winner-calibration-1",
@@ -2862,9 +2134,9 @@
               "source_version": "league-goals-1.0.0",
               "market": "ml",
               "raw_probabilities": [
-                0.313360557783232,
-                0.46388649189029807,
-                0.22275295032646977
+                0.3113976350131988,
+                0.4660971365842296,
+                0.22250522840257192
               ],
               "candidate_probabilities": null,
               "active": false,
@@ -2891,7 +2163,7 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           },
           "k": {
             "model_id": "final_combined",
@@ -2910,14 +2182,14 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           }
         }
       },
       "score_distribution": {
         "type": "independent_poisson",
-        "away_mean": 1.8821575662079149,
-        "home_mean": 1.5182768345045565,
+        "away_mean": 1.887839636755185,
+        "home_mean": 1.5137128479014885,
         "scope": "90 minutes plus stoppage time; three outcomes including draw",
         "model_ids": [
           "season_stats",
@@ -2945,7 +2217,7 @@
       },
       "startAt": "2026-12-12T14:30:00+00:00",
       "date": "2026-12-12",
-      "generated_at": "2026-12-11T08:54:41.676676+00:00",
+      "generated_at": "2026-12-12T05:09:32.732863+00:00",
       "completed": false,
       "state": "pre",
       "status": "Scheduled",
@@ -2960,8 +2232,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 1.4628352490421457,
-          "conceding_rate": 1.5128352490421455
+          "scoring_rate": 1.4633587786259543,
+          "conceding_rate": 1.5133587786259544
         },
         "away": {
           "games": 12.0,
@@ -2972,8 +2244,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 1.7628352490421455,
-          "conceding_rate": 1.9628352490421457
+          "scoring_rate": 1.7633587786259544,
+          "conceding_rate": 1.9633587786259543
         }
       },
       "model_assumptions": [
@@ -3022,7 +2294,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "monte_carlo",
@@ -3041,7 +2313,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "monte_carlo",
@@ -3060,7 +2332,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -3089,7 +2361,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "zips",
@@ -3108,7 +2380,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "zips",
@@ -3127,7 +2399,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -3156,7 +2428,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "steamer",
@@ -3175,7 +2447,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "steamer",
@@ -3194,7 +2466,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -3223,7 +2495,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "my_chd",
@@ -3242,7 +2514,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "my_chd",
@@ -3261,7 +2533,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -3282,19 +2554,19 @@
               "status": "available",
               "reason": null,
               "selection": "SC Paderborn 07",
-              "probability": 0.5195262678345222,
-              "pA": 0.26329748270919157,
-              "pB": 0.5195262678345222,
-              "pDraw": 0.21717624945628658,
+              "probability": 0.5173287710009711,
+              "pA": 0.26512393920186555,
+              "pB": 0.5173287710009711,
+              "pDraw": 0.21754728979716328,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.26329748270919157,
-                "draw": 0.21717624945628658,
-                "home": 0.5195262678345222
+                "away": 0.26512393920186555,
+                "draw": 0.21754728979716328,
+                "home": 0.5173287710009711
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -3307,8 +2579,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 1.3693657565305577,
-                "home_mean": 1.991149814817162
+                "away_mean": 1.3739730805698165,
+                "home_mean": 1.985644779596113
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -3316,9 +2588,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.5195262678345222,
-                  0.26329748270919157,
-                  0.21717624945628658
+                  0.5173287710009711,
+                  0.26512393920186555,
+                  0.21754728979716328
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -3345,7 +2617,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "season_stats",
@@ -3364,7 +2636,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -3393,7 +2665,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "chd_master_predictor",
@@ -3412,7 +2684,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "chd_master_predictor",
@@ -3431,7 +2703,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -3452,19 +2724,19 @@
               "status": "available",
               "reason": null,
               "selection": "SC Paderborn 07",
-              "probability": 0.5195262678345222,
-              "pA": 0.26329748270919157,
-              "pB": 0.5195262678345222,
-              "pDraw": 0.21717624945628658,
+              "probability": 0.5173287710009711,
+              "pA": 0.26512393920186555,
+              "pB": 0.5173287710009711,
+              "pDraw": 0.21754728979716328,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.26329748270919157,
-                "draw": 0.21717624945628658,
-                "home": 0.5195262678345222
+                "away": 0.26512393920186555,
+                "draw": 0.21754728979716328,
+                "home": 0.5173287710009711
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -3477,8 +2749,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 1.3693657565305577,
-                "home_mean": 1.991149814817162
+                "away_mean": 1.3739730805698165,
+                "home_mean": 1.985644779596113
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -3486,9 +2758,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.5195262678345222,
-                  0.26329748270919157,
-                  0.21717624945628658
+                  0.5173287710009711,
+                  0.26512393920186555,
+                  0.21754728979716328
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -3515,7 +2787,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "final_combined",
@@ -3534,7 +2806,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         }
@@ -3556,19 +2828,19 @@
             "status": "available",
             "reason": null,
             "selection": "SC Paderborn 07",
-            "probability": 0.5195262678345222,
-            "pA": 0.26329748270919157,
-            "pB": 0.5195262678345222,
-            "pDraw": 0.21717624945628658,
+            "probability": 0.5173287710009711,
+            "pA": 0.26512393920186555,
+            "pB": 0.5173287710009711,
+            "pDraw": 0.21754728979716328,
             "confidence": null,
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00",
+            "timestamp": "2026-12-12T05:09:32.732863+00:00",
             "outcomes": {
-              "away": 0.26329748270919157,
-              "draw": 0.21717624945628658,
-              "home": 0.5195262678345222
+              "away": 0.26512393920186555,
+              "draw": 0.21754728979716328,
+              "home": 0.5173287710009711
             },
             "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
             "calibration_status": "unvalidated",
@@ -3581,8 +2853,8 @@
               "family_count": 1,
               "market_available": false,
               "combination": "Single independent family; no consensus uplift",
-              "away_mean": 1.3693657565305577,
-              "home_mean": 1.991149814817162
+              "away_mean": 1.3739730805698165,
+              "home_mean": 1.985644779596113
             },
             "calibration": {
               "version": "winner-calibration-1",
@@ -3590,9 +2862,9 @@
               "source_version": "league-goals-1.0.0",
               "market": "ml",
               "raw_probabilities": [
-                0.5195262678345222,
-                0.26329748270919157,
-                0.21717624945628658
+                0.5173287710009711,
+                0.26512393920186555,
+                0.21754728979716328
               ],
               "candidate_probabilities": null,
               "active": false,
@@ -3619,7 +2891,7 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           },
           "k": {
             "model_id": "final_combined",
@@ -3638,14 +2910,14 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           }
         }
       },
       "score_distribution": {
         "type": "independent_poisson",
-        "away_mean": 1.3693657565305577,
-        "home_mean": 1.991149814817162,
+        "away_mean": 1.3739730805698165,
+        "home_mean": 1.985644779596113,
         "scope": "90 minutes plus stoppage time; three outcomes including draw",
         "model_ids": [
           "season_stats",
@@ -3673,7 +2945,7 @@
       },
       "startAt": "2026-12-12T17:30:00+00:00",
       "date": "2026-12-12",
-      "generated_at": "2026-12-11T08:54:41.676676+00:00",
+      "generated_at": "2026-12-12T05:09:32.732863+00:00",
       "completed": false,
       "state": "pre",
       "status": "Scheduled",
@@ -3688,8 +2960,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 1.3582893238065652,
-          "conceding_rate": 1.9393704048876463
+          "scoring_rate": 1.358572312770786,
+          "conceding_rate": 1.939653393851867
         },
         "away": {
           "games": 29.0,
@@ -3700,8 +2972,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 1.72315418867143,
-          "conceding_rate": 1.8582893238065652
+          "scoring_rate": 1.723437177635651,
+          "conceding_rate": 1.8585723127707858
         }
       },
       "model_assumptions": [
@@ -3750,7 +3022,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "monte_carlo",
@@ -3769,7 +3041,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "monte_carlo",
@@ -3788,7 +3060,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -3817,7 +3089,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "zips",
@@ -3836,7 +3108,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "zips",
@@ -3855,7 +3127,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -3884,7 +3156,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "steamer",
@@ -3903,7 +3175,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "steamer",
@@ -3922,7 +3194,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -3951,7 +3223,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "my_chd",
@@ -3970,7 +3242,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "my_chd",
@@ -3989,7 +3261,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -4010,19 +3282,19 @@
               "status": "available",
               "reason": null,
               "selection": "Borussia M\u00f6nchengladbach",
-              "probability": 0.3951073556587633,
-              "pA": 0.3809196762613348,
-              "pB": 0.3951073556587633,
-              "pDraw": 0.22397296807990175,
+              "probability": 0.39293433540406336,
+              "pA": 0.38307249490794243,
+              "pB": 0.39293433540406336,
+              "pDraw": 0.22399316968799382,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.3809196762613348,
-                "draw": 0.22397296807990175,
-                "home": 0.3951073556587633
+                "away": 0.38307249490794243,
+                "draw": 0.22399316968799382,
+                "home": 0.39293433540406336
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -4035,8 +3307,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 1.715935686478482,
-                "home_mean": 1.7503717337524751
+                "away_mean": 1.7211361532322382,
+                "home_mean": 1.7450717790199155
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -4044,9 +3316,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.3951073556587633,
-                  0.3809196762613348,
-                  0.22397296807990175
+                  0.39293433540406336,
+                  0.38307249490794243,
+                  0.22399316968799382
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -4073,7 +3345,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "season_stats",
@@ -4092,7 +3364,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -4121,7 +3393,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "chd_master_predictor",
@@ -4140,7 +3412,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "chd_master_predictor",
@@ -4159,7 +3431,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -4180,19 +3452,19 @@
               "status": "available",
               "reason": null,
               "selection": "Borussia M\u00f6nchengladbach",
-              "probability": 0.3951073556587633,
-              "pA": 0.3809196762613348,
-              "pB": 0.3951073556587633,
-              "pDraw": 0.22397296807990175,
+              "probability": 0.39293433540406336,
+              "pA": 0.38307249490794243,
+              "pB": 0.39293433540406336,
+              "pDraw": 0.22399316968799382,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.3809196762613348,
-                "draw": 0.22397296807990175,
-                "home": 0.3951073556587633
+                "away": 0.38307249490794243,
+                "draw": 0.22399316968799382,
+                "home": 0.39293433540406336
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -4205,8 +3477,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 1.715935686478482,
-                "home_mean": 1.7503717337524751
+                "away_mean": 1.7211361532322382,
+                "home_mean": 1.7450717790199155
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -4214,9 +3486,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.3951073556587633,
-                  0.3809196762613348,
-                  0.22397296807990175
+                  0.39293433540406336,
+                  0.38307249490794243,
+                  0.22399316968799382
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -4243,7 +3515,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "final_combined",
@@ -4262,7 +3534,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         }
@@ -4284,19 +3556,19 @@
             "status": "available",
             "reason": null,
             "selection": "Borussia M\u00f6nchengladbach",
-            "probability": 0.3951073556587633,
-            "pA": 0.3809196762613348,
-            "pB": 0.3951073556587633,
-            "pDraw": 0.22397296807990175,
+            "probability": 0.39293433540406336,
+            "pA": 0.38307249490794243,
+            "pB": 0.39293433540406336,
+            "pDraw": 0.22399316968799382,
             "confidence": null,
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00",
+            "timestamp": "2026-12-12T05:09:32.732863+00:00",
             "outcomes": {
-              "away": 0.3809196762613348,
-              "draw": 0.22397296807990175,
-              "home": 0.3951073556587633
+              "away": 0.38307249490794243,
+              "draw": 0.22399316968799382,
+              "home": 0.39293433540406336
             },
             "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
             "calibration_status": "unvalidated",
@@ -4309,8 +3581,8 @@
               "family_count": 1,
               "market_available": false,
               "combination": "Single independent family; no consensus uplift",
-              "away_mean": 1.715935686478482,
-              "home_mean": 1.7503717337524751
+              "away_mean": 1.7211361532322382,
+              "home_mean": 1.7450717790199155
             },
             "calibration": {
               "version": "winner-calibration-1",
@@ -4318,9 +3590,9 @@
               "source_version": "league-goals-1.0.0",
               "market": "ml",
               "raw_probabilities": [
-                0.3951073556587633,
-                0.3809196762613348,
-                0.22397296807990175
+                0.39293433540406336,
+                0.38307249490794243,
+                0.22399316968799382
               ],
               "candidate_probabilities": null,
               "active": false,
@@ -4347,7 +3619,7 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           },
           "k": {
             "model_id": "final_combined",
@@ -4366,14 +3638,14 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           }
         }
       },
       "score_distribution": {
         "type": "independent_poisson",
-        "away_mean": 1.715935686478482,
-        "home_mean": 1.7503717337524751,
+        "away_mean": 1.7211361532322382,
+        "home_mean": 1.7450717790199155,
         "scope": "90 minutes plus stoppage time; three outcomes including draw",
         "model_ids": [
           "season_stats",
@@ -4401,7 +3673,7 @@
       },
       "startAt": "2026-12-13T14:30:00+00:00",
       "date": "2026-12-13",
-      "generated_at": "2026-12-11T08:54:41.676676+00:00",
+      "generated_at": "2026-12-12T05:09:32.732863+00:00",
       "completed": false,
       "state": "pre",
       "status": "Scheduled",
@@ -4416,8 +3688,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 1.6015325670498084,
-          "conceding_rate": 1.72315418867143
+          "scoring_rate": 1.6018155560140293,
+          "conceding_rate": 1.723437177635651
         },
         "away": {
           "games": 29.0,
@@ -4428,8 +3700,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 1.696127161644403,
-          "conceding_rate": 1.479910945428187
+          "scoring_rate": 1.696410150608624,
+          "conceding_rate": 1.4801939343924078
         }
       },
       "model_assumptions": [
@@ -4478,7 +3750,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "monte_carlo",
@@ -4497,7 +3769,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "monte_carlo",
@@ -4516,7 +3788,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -4545,7 +3817,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "zips",
@@ -4564,7 +3836,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "zips",
@@ -4583,7 +3855,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -4612,7 +3884,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "steamer",
@@ -4631,7 +3903,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "steamer",
@@ -4650,7 +3922,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -4679,7 +3951,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "my_chd",
@@ -4698,7 +3970,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "my_chd",
@@ -4717,7 +3989,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -4738,19 +4010,19 @@
               "status": "available",
               "reason": null,
               "selection": "1. FSV Mainz 05",
-              "probability": 0.41275527310043986,
-              "pA": 0.35127092816220107,
-              "pB": 0.41275527310043986,
-              "pDraw": 0.23597379873735874,
+              "probability": 0.4106574242441104,
+              "pA": 0.3532712727429336,
+              "pB": 0.4106574242441104,
+              "pDraw": 0.23607130301295623,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.35127092816220107,
-                "draw": 0.23597379873735874,
-                "home": 0.41275527310043986
+                "away": 0.3532712727429336,
+                "draw": 0.23607130301295623,
+                "home": 0.4106574242441104
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -4763,8 +4035,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 1.5007164789851986,
-                "home_mean": 1.6435996085077305
+                "away_mean": 1.5052961782643282,
+                "home_mean": 1.6386348976946157
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -4772,9 +4044,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.41275527310043986,
-                  0.35127092816220107,
-                  0.23597379873735874
+                  0.4106574242441104,
+                  0.3532712727429336,
+                  0.23607130301295623
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -4801,7 +4073,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "season_stats",
@@ -4820,7 +4092,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -4849,7 +4121,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "chd_master_predictor",
@@ -4868,7 +4140,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "chd_master_predictor",
@@ -4887,7 +4159,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -4908,19 +4180,19 @@
               "status": "available",
               "reason": null,
               "selection": "1. FSV Mainz 05",
-              "probability": 0.41275527310043986,
-              "pA": 0.35127092816220107,
-              "pB": 0.41275527310043986,
-              "pDraw": 0.23597379873735874,
+              "probability": 0.4106574242441104,
+              "pA": 0.3532712727429336,
+              "pB": 0.4106574242441104,
+              "pDraw": 0.23607130301295623,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.35127092816220107,
-                "draw": 0.23597379873735874,
-                "home": 0.41275527310043986
+                "away": 0.3532712727429336,
+                "draw": 0.23607130301295623,
+                "home": 0.4106574242441104
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -4933,8 +4205,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 1.5007164789851986,
-                "home_mean": 1.6435996085077305
+                "away_mean": 1.5052961782643282,
+                "home_mean": 1.6386348976946157
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -4942,9 +4214,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.41275527310043986,
-                  0.35127092816220107,
-                  0.23597379873735874
+                  0.4106574242441104,
+                  0.3532712727429336,
+                  0.23607130301295623
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -4971,7 +4243,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "final_combined",
@@ -4990,7 +4262,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         }
@@ -5012,19 +4284,19 @@
             "status": "available",
             "reason": null,
             "selection": "1. FSV Mainz 05",
-            "probability": 0.41275527310043986,
-            "pA": 0.35127092816220107,
-            "pB": 0.41275527310043986,
-            "pDraw": 0.23597379873735874,
+            "probability": 0.4106574242441104,
+            "pA": 0.3532712727429336,
+            "pB": 0.4106574242441104,
+            "pDraw": 0.23607130301295623,
             "confidence": null,
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00",
+            "timestamp": "2026-12-12T05:09:32.732863+00:00",
             "outcomes": {
-              "away": 0.35127092816220107,
-              "draw": 0.23597379873735874,
-              "home": 0.41275527310043986
+              "away": 0.3532712727429336,
+              "draw": 0.23607130301295623,
+              "home": 0.4106574242441104
             },
             "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
             "calibration_status": "unvalidated",
@@ -5037,8 +4309,8 @@
               "family_count": 1,
               "market_available": false,
               "combination": "Single independent family; no consensus uplift",
-              "away_mean": 1.5007164789851986,
-              "home_mean": 1.6435996085077305
+              "away_mean": 1.5052961782643282,
+              "home_mean": 1.6386348976946157
             },
             "calibration": {
               "version": "winner-calibration-1",
@@ -5046,9 +4318,9 @@
               "source_version": "league-goals-1.0.0",
               "market": "ml",
               "raw_probabilities": [
-                0.41275527310043986,
-                0.35127092816220107,
-                0.23597379873735874
+                0.4106574242441104,
+                0.3532712727429336,
+                0.23607130301295623
               ],
               "candidate_probabilities": null,
               "active": false,
@@ -5075,7 +4347,7 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           },
           "k": {
             "model_id": "final_combined",
@@ -5094,14 +4366,14 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           }
         }
       },
       "score_distribution": {
         "type": "independent_poisson",
-        "away_mean": 1.5007164789851986,
-        "home_mean": 1.6435996085077305,
+        "away_mean": 1.5052961782643282,
+        "home_mean": 1.6386348976946157,
         "scope": "90 minutes plus stoppage time; three outcomes including draw",
         "model_ids": [
           "season_stats",
@@ -5129,7 +4401,7 @@
       },
       "startAt": "2026-12-13T16:30:00+00:00",
       "date": "2026-12-13",
-      "generated_at": "2026-12-11T08:54:41.676676+00:00",
+      "generated_at": "2026-12-12T05:09:32.732863+00:00",
       "completed": false,
       "state": "pre",
       "status": "Scheduled",
@@ -5144,8 +4416,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 1.696127161644403,
-          "conceding_rate": 1.6826136481308895
+          "scoring_rate": 1.696410150608624,
+          "conceding_rate": 1.6828966370951104
         },
         "away": {
           "games": 29.0,
@@ -5156,8 +4428,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 2.8447758102930516,
-          "conceding_rate": 1.115046080563322
+          "scoring_rate": 2.8450587992572722,
+          "conceding_rate": 1.1153290695275428
         }
       },
       "model_assumptions": [
@@ -5206,7 +4478,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "monte_carlo",
@@ -5225,7 +4497,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "monte_carlo",
@@ -5244,7 +4516,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -5273,7 +4545,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "zips",
@@ -5292,7 +4564,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "zips",
@@ -5311,7 +4583,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -5340,7 +4612,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "steamer",
@@ -5359,7 +4631,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "steamer",
@@ -5378,7 +4650,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -5407,7 +4679,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "my_chd",
@@ -5426,7 +4698,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "my_chd",
@@ -5445,7 +4717,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -5466,19 +4738,19 @@
               "status": "available",
               "reason": null,
               "selection": "FC Bayern M\u00fcnchen",
-              "probability": 0.6256953563333184,
-              "pA": 0.6256953563333184,
-              "pB": 0.19056101314135399,
-              "pDraw": 0.18374363052532797,
+              "probability": 0.6278703774079707,
+              "pA": 0.6278703774079707,
+              "pB": 0.18901598322142502,
+              "pDraw": 0.18311363937060357,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.6256953563333184,
-                "draw": 0.18374363052532797,
-                "home": 0.19056101314135399
+                "away": 0.6278703774079707,
+                "draw": 0.18311363937060357,
+                "home": 0.18901598322142502
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -5491,8 +4763,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 2.4578114103275785,
-                "home_mean": 1.311522956974924
+                "away_mean": 2.4651555509930234,
+                "home_mean": 1.307630243458513
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -5500,9 +4772,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.19056101314135399,
-                  0.6256953563333184,
-                  0.18374363052532797
+                  0.18901598322142502,
+                  0.6278703774079707,
+                  0.18311363937060357
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -5529,7 +4801,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "season_stats",
@@ -5548,7 +4820,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -5577,7 +4849,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "chd_master_predictor",
@@ -5596,7 +4868,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "chd_master_predictor",
@@ -5615,7 +4887,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -5636,19 +4908,19 @@
               "status": "available",
               "reason": null,
               "selection": "FC Bayern M\u00fcnchen",
-              "probability": 0.6256953563333184,
-              "pA": 0.6256953563333184,
-              "pB": 0.19056101314135399,
-              "pDraw": 0.18374363052532797,
+              "probability": 0.6278703774079707,
+              "pA": 0.6278703774079707,
+              "pB": 0.18901598322142502,
+              "pDraw": 0.18311363937060357,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.6256953563333184,
-                "draw": 0.18374363052532797,
-                "home": 0.19056101314135399
+                "away": 0.6278703774079707,
+                "draw": 0.18311363937060357,
+                "home": 0.18901598322142502
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -5661,8 +4933,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 2.4578114103275785,
-                "home_mean": 1.311522956974924
+                "away_mean": 2.4651555509930234,
+                "home_mean": 1.307630243458513
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -5670,9 +4942,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.19056101314135399,
-                  0.6256953563333184,
-                  0.18374363052532797
+                  0.18901598322142502,
+                  0.6278703774079707,
+                  0.18311363937060357
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -5699,7 +4971,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "final_combined",
@@ -5718,7 +4990,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         }
@@ -5740,19 +5012,19 @@
             "status": "available",
             "reason": null,
             "selection": "FC Bayern M\u00fcnchen",
-            "probability": 0.6256953563333184,
-            "pA": 0.6256953563333184,
-            "pB": 0.19056101314135399,
-            "pDraw": 0.18374363052532797,
+            "probability": 0.6278703774079707,
+            "pA": 0.6278703774079707,
+            "pB": 0.18901598322142502,
+            "pDraw": 0.18311363937060357,
             "confidence": null,
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00",
+            "timestamp": "2026-12-12T05:09:32.732863+00:00",
             "outcomes": {
-              "away": 0.6256953563333184,
-              "draw": 0.18374363052532797,
-              "home": 0.19056101314135399
+              "away": 0.6278703774079707,
+              "draw": 0.18311363937060357,
+              "home": 0.18901598322142502
             },
             "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
             "calibration_status": "unvalidated",
@@ -5765,8 +5037,8 @@
               "family_count": 1,
               "market_available": false,
               "combination": "Single independent family; no consensus uplift",
-              "away_mean": 2.4578114103275785,
-              "home_mean": 1.311522956974924
+              "away_mean": 2.4651555509930234,
+              "home_mean": 1.307630243458513
             },
             "calibration": {
               "version": "winner-calibration-1",
@@ -5774,9 +5046,9 @@
               "source_version": "league-goals-1.0.0",
               "market": "ml",
               "raw_probabilities": [
-                0.19056101314135399,
-                0.6256953563333184,
-                0.18374363052532797
+                0.18901598322142502,
+                0.6278703774079707,
+                0.18311363937060357
               ],
               "candidate_probabilities": null,
               "active": false,
@@ -5803,7 +5075,7 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           },
           "k": {
             "model_id": "final_combined",
@@ -5822,14 +5094,14 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           }
         }
       },
       "score_distribution": {
         "type": "independent_poisson",
-        "away_mean": 2.4578114103275785,
-        "home_mean": 1.311522956974924,
+        "away_mean": 2.4651555509930234,
+        "home_mean": 1.307630243458513,
         "scope": "90 minutes plus stoppage time; three outcomes including draw",
         "model_ids": [
           "season_stats",
@@ -5857,7 +5129,7 @@
       },
       "startAt": "2026-12-13T18:30:00+00:00",
       "date": "2026-12-13",
-      "generated_at": "2026-12-11T08:54:41.676676+00:00",
+      "generated_at": "2026-12-12T05:09:32.732863+00:00",
       "completed": false,
       "state": "pre",
       "status": "Scheduled",
@@ -5872,8 +5144,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 1.5339649994822409,
-          "conceding_rate": 1.7096406751579165
+          "scoring_rate": 1.5342479884464617,
+          "conceding_rate": 1.7099236641221374
         },
         "away": {
           "games": 29.0,
@@ -5884,8 +5156,8 @@
           "season": 2026,
           "source": "OpenLigaDB",
           "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
-          "scoring_rate": 2.060992026509268,
-          "conceding_rate": 1.5069379724552139
+          "scoring_rate": 2.0612750154734885,
+          "conceding_rate": 1.5072209614194347
         }
       },
       "model_assumptions": [
@@ -5934,7 +5206,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "monte_carlo",
@@ -5953,7 +5225,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "monte_carlo",
@@ -5972,7 +5244,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -6001,7 +5273,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "zips",
@@ -6020,7 +5292,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "zips",
@@ -6039,7 +5311,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -6068,7 +5340,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "steamer",
@@ -6087,7 +5359,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "steamer",
@@ -6106,7 +5378,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -6135,7 +5407,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "my_chd",
@@ -6154,7 +5426,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "my_chd",
@@ -6173,7 +5445,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -6194,19 +5466,19 @@
               "status": "available",
               "reason": null,
               "selection": "Bayer 04 Leverkusen",
-              "probability": 0.43032651243853637,
-              "pA": 0.43032651243853637,
-              "pB": 0.3448722028244774,
-              "pDraw": 0.22480128473698618,
+              "probability": 0.4325223549373637,
+              "pA": 0.4325223549373637,
+              "pB": 0.3428196878723506,
+              "pDraw": 0.22465795719028567,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.43032651243853637,
-                "draw": 0.22480128473698618,
-                "home": 0.3448722028244774
+                "away": 0.4325223549373637,
+                "draw": 0.22465795719028567,
+                "home": 0.3428196878723506
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -6219,8 +5491,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 1.809244478327982,
-                "home_mean": 1.6030072975256229
+                "away_mean": 1.8147144663022459,
+                "home_mean": 1.5981721577936279
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -6228,9 +5500,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.3448722028244774,
-                  0.43032651243853637,
-                  0.22480128473698618
+                  0.3428196878723506,
+                  0.4325223549373637,
+                  0.22465795719028567
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -6257,7 +5529,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "season_stats",
@@ -6276,7 +5548,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -6305,7 +5577,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "ou": {
               "model_id": "chd_master_predictor",
@@ -6324,7 +5596,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "chd_master_predictor",
@@ -6343,7 +5615,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         },
@@ -6364,19 +5636,19 @@
               "status": "available",
               "reason": null,
               "selection": "Bayer 04 Leverkusen",
-              "probability": 0.43032651243853637,
-              "pA": 0.43032651243853637,
-              "pB": 0.3448722028244774,
-              "pDraw": 0.22480128473698618,
+              "probability": 0.4325223549373637,
+              "pA": 0.4325223549373637,
+              "pB": 0.3428196878723506,
+              "pDraw": 0.22465795719028567,
               "confidence": null,
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00",
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
               "outcomes": {
-                "away": 0.43032651243853637,
-                "draw": 0.22480128473698618,
-                "home": 0.3448722028244774
+                "away": 0.4325223549373637,
+                "draw": 0.22465795719028567,
+                "home": 0.3428196878723506
               },
               "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
               "calibration_status": "unvalidated",
@@ -6389,8 +5661,8 @@
                 "family_count": 1,
                 "market_available": false,
                 "combination": "Single independent family; no consensus uplift",
-                "away_mean": 1.809244478327982,
-                "home_mean": 1.6030072975256229
+                "away_mean": 1.8147144663022459,
+                "home_mean": 1.5981721577936279
               },
               "calibration": {
                 "version": "winner-calibration-1",
@@ -6398,9 +5670,9 @@
                 "source_version": "league-goals-1.0.0",
                 "market": "ml",
                 "raw_probabilities": [
-                  0.3448722028244774,
-                  0.43032651243853637,
-                  0.22480128473698618
+                  0.3428196878723506,
+                  0.4325223549373637,
+                  0.22465795719028567
                 ],
                 "candidate_probabilities": null,
                 "active": false,
@@ -6427,7 +5699,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             },
             "k": {
               "model_id": "final_combined",
@@ -6446,7 +5718,7 @@
               "odds": null,
               "line": null,
               "edge": null,
-              "timestamp": "2026-12-11T08:54:41.676676+00:00"
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
             }
           }
         }
@@ -6468,19 +5740,19 @@
             "status": "available",
             "reason": null,
             "selection": "Bayer 04 Leverkusen",
-            "probability": 0.43032651243853637,
-            "pA": 0.43032651243853637,
-            "pB": 0.3448722028244774,
-            "pDraw": 0.22480128473698618,
+            "probability": 0.4325223549373637,
+            "pA": 0.4325223549373637,
+            "pB": 0.3428196878723506,
+            "pDraw": 0.22465795719028567,
             "confidence": null,
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00",
+            "timestamp": "2026-12-12T05:09:32.732863+00:00",
             "outcomes": {
-              "away": 0.43032651243853637,
-              "draw": 0.22480128473698618,
-              "home": 0.3448722028244774
+              "away": 0.4325223549373637,
+              "draw": 0.22465795719028567,
+              "home": 0.3428196878723506
             },
             "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
             "calibration_status": "unvalidated",
@@ -6493,8 +5765,8 @@
               "family_count": 1,
               "market_available": false,
               "combination": "Single independent family; no consensus uplift",
-              "away_mean": 1.809244478327982,
-              "home_mean": 1.6030072975256229
+              "away_mean": 1.8147144663022459,
+              "home_mean": 1.5981721577936279
             },
             "calibration": {
               "version": "winner-calibration-1",
@@ -6502,9 +5774,9 @@
               "source_version": "league-goals-1.0.0",
               "market": "ml",
               "raw_probabilities": [
-                0.3448722028244774,
-                0.43032651243853637,
-                0.22480128473698618
+                0.3428196878723506,
+                0.4325223549373637,
+                0.22465795719028567
               ],
               "candidate_probabilities": null,
               "active": false,
@@ -6531,7 +5803,7 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           },
           "k": {
             "model_id": "final_combined",
@@ -6550,14 +5822,742 @@
             "odds": null,
             "line": null,
             "edge": null,
-            "timestamp": "2026-12-11T08:54:41.676676+00:00"
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
           }
         }
       },
       "score_distribution": {
         "type": "independent_poisson",
-        "away_mean": 1.809244478327982,
-        "home_mean": 1.6030072975256229,
+        "away_mean": 1.8147144663022459,
+        "home_mean": 1.5981721577936279,
+        "scope": "90 minutes plus stoppage time; three outcomes including draw",
+        "model_ids": [
+          "season_stats",
+          "final_combined"
+        ],
+        "calibration_status": "unvalidated",
+        "note": "Season baseline; injuries and confirmed lineups are not modeled. No bookmaker line supplied."
+      }
+    },
+    {
+      "id": "soc_openligadb_83273",
+      "event_id": "83273",
+      "provider": "openligadb",
+      "sport": "SOC",
+      "league": "Bundesliga",
+      "league_id": "bl1",
+      "season": 2026,
+      "source": "OpenLigaDB",
+      "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+      "attribution": {
+        "name": "OpenLigaDB",
+        "url": "https://www.openligadb.de/",
+        "license": "ODbL-1.0",
+        "license_url": "https://opendatacommons.org/licenses/odbl/1-0/"
+      },
+      "startAt": "2026-12-18T19:30:00+00:00",
+      "date": "2026-12-18",
+      "generated_at": "2026-12-12T05:09:32.732863+00:00",
+      "completed": false,
+      "state": "pre",
+      "status": "Scheduled",
+      "markets": {},
+      "stats": {
+        "home": {
+          "games": 29.0,
+          "goals_for": 92.0,
+          "goals_against": 28.0,
+          "current_games": 12,
+          "prior_games": 34,
+          "season": 2026,
+          "source": "OpenLigaDB",
+          "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
+          "scoring_rate": 2.8450587992572722,
+          "conceding_rate": 1.1153290695275428
+        },
+        "away": {
+          "games": 29.0,
+          "goals_for": 43.5,
+          "goals_against": 50.0,
+          "current_games": 12,
+          "prior_games": 34,
+          "season": 2026,
+          "source": "OpenLigaDB",
+          "metric_basis": "Weighted completed 90-minute goals; half-weight prior season and eight-game league shrinkage",
+          "scoring_rate": 1.5342479884464617,
+          "conceding_rate": 1.7099236641221374
+        }
+      },
+      "model_assumptions": [
+        "Season goal-rate baseline; no injury or confirmed lineup adjustment",
+        "Previous season weighted 0.5; team rates shrunk by eight league-average games"
+      ],
+      "home": "FC Bayern M\u00fcnchen",
+      "home_abbr": "Bayern",
+      "home_team": {
+        "id": "40",
+        "name": "FC Bayern M\u00fcnchen"
+      },
+      "away": "SV Werder Bremen",
+      "away_abbr": "Bremen",
+      "away_team": {
+        "id": "134",
+        "name": "SV Werder Bremen"
+      },
+      "data_quality": {
+        "status": "validated_inputs",
+        "prediction_available": true
+      },
+      "models": {
+        "monte_carlo": {
+          "model_id": "monte_carlo",
+          "model_name": "Monte Carlo",
+          "model_version": "league-goals-1.0.0",
+          "sport": "SOC",
+          "status": "unavailable",
+          "reason": "This model has no validated implementation for these league inputs",
+          "markets": {
+            "ml": {
+              "model_id": "monte_carlo",
+              "model_name": "Monte Carlo",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "ml",
+              "status": "unavailable",
+              "reason": "This model has no validated implementation for these league inputs",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            },
+            "ou": {
+              "model_id": "monte_carlo",
+              "model_name": "Monte Carlo",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "ou",
+              "status": "unavailable",
+              "reason": "This model has no validated implementation for these league inputs",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            },
+            "k": {
+              "model_id": "monte_carlo",
+              "model_name": "Monte Carlo",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "k",
+              "status": "unavailable",
+              "reason": "This model has no validated implementation for these league inputs",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            }
+          }
+        },
+        "zips": {
+          "model_id": "zips",
+          "model_name": "ZiPS",
+          "model_version": "league-goals-1.0.0",
+          "sport": "SOC",
+          "status": "unavailable",
+          "reason": "This model is MLB-only",
+          "markets": {
+            "ml": {
+              "model_id": "zips",
+              "model_name": "ZiPS",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "ml",
+              "status": "unavailable",
+              "reason": "This model is MLB-only",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            },
+            "ou": {
+              "model_id": "zips",
+              "model_name": "ZiPS",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "ou",
+              "status": "unavailable",
+              "reason": "This model is MLB-only",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            },
+            "k": {
+              "model_id": "zips",
+              "model_name": "ZiPS",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "k",
+              "status": "unavailable",
+              "reason": "This model is MLB-only",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            }
+          }
+        },
+        "steamer": {
+          "model_id": "steamer",
+          "model_name": "Steamer",
+          "model_version": "league-goals-1.0.0",
+          "sport": "SOC",
+          "status": "unavailable",
+          "reason": "This model is MLB-only",
+          "markets": {
+            "ml": {
+              "model_id": "steamer",
+              "model_name": "Steamer",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "ml",
+              "status": "unavailable",
+              "reason": "This model is MLB-only",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            },
+            "ou": {
+              "model_id": "steamer",
+              "model_name": "Steamer",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "ou",
+              "status": "unavailable",
+              "reason": "This model is MLB-only",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            },
+            "k": {
+              "model_id": "steamer",
+              "model_name": "Steamer",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "k",
+              "status": "unavailable",
+              "reason": "This model is MLB-only",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            }
+          }
+        },
+        "my_chd": {
+          "model_id": "my_chd",
+          "model_name": "My CHD",
+          "model_version": "league-goals-1.0.0",
+          "sport": "SOC",
+          "status": "unavailable",
+          "reason": "This model has no validated implementation for these league inputs",
+          "markets": {
+            "ml": {
+              "model_id": "my_chd",
+              "model_name": "My CHD",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "ml",
+              "status": "unavailable",
+              "reason": "This model has no validated implementation for these league inputs",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            },
+            "ou": {
+              "model_id": "my_chd",
+              "model_name": "My CHD",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "ou",
+              "status": "unavailable",
+              "reason": "This model has no validated implementation for these league inputs",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            },
+            "k": {
+              "model_id": "my_chd",
+              "model_name": "My CHD",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "k",
+              "status": "unavailable",
+              "reason": "This model has no validated implementation for these league inputs",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            }
+          }
+        },
+        "season_stats": {
+          "model_id": "season_stats",
+          "model_name": "Season Stats",
+          "model_version": "league-goals-1.0.0",
+          "sport": "SOC",
+          "status": "available",
+          "reason": null,
+          "markets": {
+            "ml": {
+              "model_id": "season_stats",
+              "model_name": "Season Stats",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "ml",
+              "status": "available",
+              "reason": null,
+              "selection": "FC Bayern M\u00fcnchen",
+              "probability": 0.83815360112373,
+              "pA": 0.06090307441496282,
+              "pB": 0.83815360112373,
+              "pDraw": 0.10094332446130663,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
+              "outcomes": {
+                "away": 0.06090307441496282,
+                "draw": 0.10094332446130663,
+                "home": 0.83815360112373
+              },
+              "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
+              "calibration_status": "unvalidated",
+              "implementation_type": "internal_baseline",
+              "methodology": "Independent Poisson scoring from measured team/goalie season inputs; uncalibrated baseline",
+              "inputs": {
+                "source_models": [
+                  "season_stats"
+                ],
+                "family_count": 1,
+                "market_available": false,
+                "combination": "Single independent family; no consensus uplift",
+                "away_mean": 0.8810371544756819,
+                "home_mean": 3.362165145443128
+              },
+              "calibration": {
+                "version": "winner-calibration-1",
+                "signature": "42d9f10704fabe126101",
+                "source_version": "league-goals-1.0.0",
+                "market": "ml",
+                "raw_probabilities": [
+                  0.83815360112373,
+                  0.06090307441496282,
+                  0.10094332446130663
+                ],
+                "candidate_probabilities": null,
+                "active": false,
+                "status": "collecting_training_data",
+                "training_games": 82,
+                "required_training_games": 100,
+                "trained_through": "2026-12-06T23:57:24.802636+00:00"
+              }
+            },
+            "ou": {
+              "model_id": "season_stats",
+              "model_name": "Season Stats",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "ou",
+              "status": "unavailable",
+              "reason": "A verified bookmaker line is required for a market selection",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            },
+            "k": {
+              "model_id": "season_stats",
+              "model_name": "Season Stats",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "k",
+              "status": "unavailable",
+              "reason": "A verified bookmaker line is required for a market selection",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            }
+          }
+        },
+        "chd_master_predictor": {
+          "model_id": "chd_master_predictor",
+          "model_name": "CHD Master Predictor",
+          "model_version": "league-goals-1.0.0",
+          "sport": "SOC",
+          "status": "unavailable",
+          "reason": "This model has no validated implementation for these league inputs",
+          "markets": {
+            "ml": {
+              "model_id": "chd_master_predictor",
+              "model_name": "CHD Master Predictor",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "ml",
+              "status": "unavailable",
+              "reason": "This model has no validated implementation for these league inputs",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            },
+            "ou": {
+              "model_id": "chd_master_predictor",
+              "model_name": "CHD Master Predictor",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "ou",
+              "status": "unavailable",
+              "reason": "This model has no validated implementation for these league inputs",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            },
+            "k": {
+              "model_id": "chd_master_predictor",
+              "model_name": "CHD Master Predictor",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "k",
+              "status": "unavailable",
+              "reason": "This model has no validated implementation for these league inputs",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            }
+          }
+        },
+        "final_combined": {
+          "model_id": "final_combined",
+          "model_name": "Final Combined All Models",
+          "model_version": "league-goals-1.0.0",
+          "sport": "SOC",
+          "status": "available",
+          "reason": null,
+          "markets": {
+            "ml": {
+              "model_id": "final_combined",
+              "model_name": "Final Combined All Models",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "ml",
+              "status": "available",
+              "reason": null,
+              "selection": "FC Bayern M\u00fcnchen",
+              "probability": 0.83815360112373,
+              "pA": 0.06090307441496282,
+              "pB": 0.83815360112373,
+              "pDraw": 0.10094332446130663,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00",
+              "outcomes": {
+                "away": 0.06090307441496282,
+                "draw": 0.10094332446130663,
+                "home": 0.83815360112373
+              },
+              "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
+              "calibration_status": "unvalidated",
+              "implementation_type": "internal_ensemble",
+              "methodology": "Independent Poisson scoring from measured team/goalie season inputs; uncalibrated baseline",
+              "inputs": {
+                "source_models": [
+                  "season_stats"
+                ],
+                "family_count": 1,
+                "market_available": false,
+                "combination": "Single independent family; no consensus uplift",
+                "away_mean": 0.8810371544756819,
+                "home_mean": 3.362165145443128
+              },
+              "calibration": {
+                "version": "winner-calibration-1",
+                "signature": "3b0c8c96b937e5e45b92",
+                "source_version": "league-goals-1.0.0",
+                "market": "ml",
+                "raw_probabilities": [
+                  0.83815360112373,
+                  0.06090307441496282,
+                  0.10094332446130663
+                ],
+                "candidate_probabilities": null,
+                "active": false,
+                "status": "collecting_training_data",
+                "training_games": 82,
+                "required_training_games": 100,
+                "trained_through": "2026-12-06T23:57:24.802636+00:00"
+              }
+            },
+            "ou": {
+              "model_id": "final_combined",
+              "model_name": "Final Combined All Models",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "ou",
+              "status": "unavailable",
+              "reason": "A verified bookmaker line is required for a market selection",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            },
+            "k": {
+              "model_id": "final_combined",
+              "model_name": "Final Combined All Models",
+              "model_version": "league-goals-1.0.0",
+              "sport": "SOC",
+              "market": "k",
+              "status": "unavailable",
+              "reason": "A verified bookmaker line is required for a market selection",
+              "selection": null,
+              "probability": null,
+              "pA": null,
+              "pB": null,
+              "pDraw": null,
+              "confidence": null,
+              "odds": null,
+              "line": null,
+              "edge": null,
+              "timestamp": "2026-12-12T05:09:32.732863+00:00"
+            }
+          }
+        }
+      },
+      "ensemble": {
+        "model_id": "final_combined",
+        "model_name": "Final Combined All Models",
+        "model_version": "league-goals-1.0.0",
+        "sport": "SOC",
+        "status": "available",
+        "reason": null,
+        "markets": {
+          "ml": {
+            "model_id": "final_combined",
+            "model_name": "Final Combined All Models",
+            "model_version": "league-goals-1.0.0",
+            "sport": "SOC",
+            "market": "ml",
+            "status": "available",
+            "reason": null,
+            "selection": "FC Bayern M\u00fcnchen",
+            "probability": 0.83815360112373,
+            "pA": 0.06090307441496282,
+            "pB": 0.83815360112373,
+            "pDraw": 0.10094332446130663,
+            "confidence": null,
+            "odds": null,
+            "line": null,
+            "edge": null,
+            "timestamp": "2026-12-12T05:09:32.732863+00:00",
+            "outcomes": {
+              "away": 0.06090307441496282,
+              "draw": 0.10094332446130663,
+              "home": 0.83815360112373
+            },
+            "market_scope": "90 minutes plus stoppage time; three outcomes including draw",
+            "calibration_status": "unvalidated",
+            "implementation_type": "internal_ensemble",
+            "methodology": "Independent Poisson scoring from measured team/goalie season inputs; uncalibrated baseline",
+            "inputs": {
+              "source_models": [
+                "season_stats"
+              ],
+              "family_count": 1,
+              "market_available": false,
+              "combination": "Single independent family; no consensus uplift",
+              "away_mean": 0.8810371544756819,
+              "home_mean": 3.362165145443128
+            },
+            "calibration": {
+              "version": "winner-calibration-1",
+              "signature": "3b0c8c96b937e5e45b92",
+              "source_version": "league-goals-1.0.0",
+              "market": "ml",
+              "raw_probabilities": [
+                0.83815360112373,
+                0.06090307441496282,
+                0.10094332446130663
+              ],
+              "candidate_probabilities": null,
+              "active": false,
+              "status": "collecting_training_data",
+              "training_games": 82,
+              "required_training_games": 100,
+              "trained_through": "2026-12-06T23:57:24.802636+00:00"
+            }
+          },
+          "ou": {
+            "model_id": "final_combined",
+            "model_name": "Final Combined All Models",
+            "model_version": "league-goals-1.0.0",
+            "sport": "SOC",
+            "market": "ou",
+            "status": "unavailable",
+            "reason": "A verified bookmaker line is required for a market selection",
+            "selection": null,
+            "probability": null,
+            "pA": null,
+            "pB": null,
+            "pDraw": null,
+            "confidence": null,
+            "odds": null,
+            "line": null,
+            "edge": null,
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
+          },
+          "k": {
+            "model_id": "final_combined",
+            "model_name": "Final Combined All Models",
+            "model_version": "league-goals-1.0.0",
+            "sport": "SOC",
+            "market": "k",
+            "status": "unavailable",
+            "reason": "A verified bookmaker line is required for a market selection",
+            "selection": null,
+            "probability": null,
+            "pA": null,
+            "pB": null,
+            "pDraw": null,
+            "confidence": null,
+            "odds": null,
+            "line": null,
+            "edge": null,
+            "timestamp": "2026-12-12T05:09:32.732863+00:00"
+          }
+        }
+      },
+      "score_distribution": {
+        "type": "independent_poisson",
+        "away_mean": 0.8810371544756819,
+        "home_mean": 3.362165145443128,
         "scope": "90 minutes plus stoppage time; three outcomes including draw",
         "model_ids": [
           "season_stats",
