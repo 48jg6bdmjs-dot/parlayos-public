@@ -1,8 +1,8 @@
 {
   "status": "collecting_prospective_evidence",
-  "updated": "2026-12-19T16:33:43.761342+00:00",
+  "updated": "2026-12-19T20:54:19.973484+00:00",
   "captured_games": 1703,
-  "verified_settled_games": 1594,
+  "verified_settled_games": 1600,
   "model_scores": [
     {
       "sport": "MLB",
@@ -1051,11 +1051,11 @@
       "sport": "SOC",
       "model": "season_stats",
       "version": "league-goals-1.0.0",
-      "n": 92,
+      "n": 97,
       "outcome_type": "three_way_90_minutes",
-      "brier": 0.5961497665129313,
-      "log_loss": 0.9976313136812412,
-      "accuracy": 0.5543478260869565,
+      "brier": 0.5968989039463436,
+      "log_loss": 0.9989042990578338,
+      "accuracy": 0.5567010309278351,
       "uniform_baseline_brier": 0.6666666666666666,
       "uniform_baseline_log_loss": 1.0986122886681098,
       "calibration_bins": []
@@ -1064,11 +1064,11 @@
       "sport": "SOC",
       "model": "final_combined",
       "version": "league-goals-1.0.0",
-      "n": 92,
+      "n": 97,
       "outcome_type": "three_way_90_minutes",
-      "brier": 0.5961497665129313,
-      "log_loss": 0.9976313136812412,
-      "accuracy": 0.5543478260869565,
+      "brier": 0.5968989039463436,
+      "log_loss": 0.9989042990578338,
+      "accuracy": 0.5567010309278351,
       "uniform_baseline_brier": 0.6666666666666666,
       "uniform_baseline_log_loss": 1.0986122886681098,
       "calibration_bins": []
@@ -2015,13 +2015,13 @@
       "sport": "NHL",
       "model": "season_stats",
       "version": "league-goals-1.0.0",
-      "n": 509,
+      "n": 510,
       "outcome_type": "binary winner",
       "uniform_baseline_brier": 0.25,
       "uniform_baseline_log_loss": 0.6931471805599453,
-      "brier": 0.24203018176019783,
-      "log_loss": 0.6770037586805492,
-      "accuracy": 0.5618860510805501,
+      "brier": 0.24207311186337563,
+      "log_loss": 0.6770900323024373,
+      "accuracy": 0.5607843137254902,
       "calibration_bins": [
         {
           "lower": 0.3,
@@ -2040,9 +2040,9 @@
         {
           "lower": 0.5,
           "upper": 0.6,
-          "n": 218,
-          "mean_forecast": 0.5410486708102049,
-          "observed_away_rate": 0.5412844036697247
+          "n": 219,
+          "mean_forecast": 0.5409239547814676,
+          "observed_away_rate": 0.5388127853881278
         },
         {
           "lower": 0.6,
@@ -2057,13 +2057,13 @@
       "sport": "NHL",
       "model": "final_combined",
       "version": "league-goals-1.0.0",
-      "n": 509,
+      "n": 510,
       "outcome_type": "binary winner",
       "uniform_baseline_brier": 0.25,
       "uniform_baseline_log_loss": 0.6931471805599453,
-      "brier": 0.24203018176019783,
-      "log_loss": 0.6770037586805492,
-      "accuracy": 0.5618860510805501,
+      "brier": 0.24207311186337563,
+      "log_loss": 0.6770900323024373,
+      "accuracy": 0.5607843137254902,
       "calibration_bins": [
         {
           "lower": 0.3,
@@ -2082,9 +2082,9 @@
         {
           "lower": 0.5,
           "upper": 0.6,
-          "n": 218,
-          "mean_forecast": 0.5410486708102049,
-          "observed_away_rate": 0.5412844036697247
+          "n": 219,
+          "mean_forecast": 0.5409239547814676,
+          "observed_away_rate": 0.5388127853881278
         },
         {
           "lower": 0.6,
@@ -2714,7 +2714,7 @@
   ],
   "model_lab": {
     "schema_version": 1,
-    "as_of": "2026-12-19T16:33:43.761360+00:00",
+    "as_of": "2026-12-19T20:54:19.973507+00:00",
     "market": "moneyline",
     "confident_threshold": 0.65,
     "sports": [
@@ -3245,31 +3245,31 @@
           "season_stats": "league-goals-1.0.0",
           "final_combined": "league-goals-1.0.0"
         },
-        "verified_games": 509,
-        "matched_games": 509,
+        "verified_games": 510,
+        "matched_games": 510,
         "excluded_from_comparison": 0,
         "coverage": {
-          "season_stats": 509,
-          "final_combined": 509
+          "season_stats": 510,
+          "final_combined": 510
         },
         "first_start": "2026-09-29T23:00:00+00:00",
-        "last_start": "2026-12-19T03:00:00+00:00",
+        "last_start": "2026-12-19T17:00:00+00:00",
         "scores": [
           {
             "model": "final_combined",
             "version": "league-goals-1.0.0",
-            "n": 509,
+            "n": 510,
             "correct": 286,
-            "accuracy": 0.5618860510805501,
-            "brier": 0.24203018176019786,
-            "log_loss": 0.6770037586805492,
+            "accuracy": 0.5607843137254902,
+            "brier": 0.24207311186337566,
+            "log_loss": 0.6770900323024373,
             "reliability": [
               {
                 "lower": 0.5,
                 "upper": 0.6,
-                "n": 457,
-                "mean_probability": 0.5384462852007853,
-                "observed_win_rate": 0.5426695842450766
+                "n": 458,
+                "mean_probability": 0.5383923323084621,
+                "observed_win_rate": 0.5414847161572053
               },
               {
                 "lower": 0.6,
@@ -3296,18 +3296,18 @@
           {
             "model": "season_stats",
             "version": "league-goals-1.0.0",
-            "n": 509,
+            "n": 510,
             "correct": 286,
-            "accuracy": 0.5618860510805501,
-            "brier": 0.24203018176019786,
-            "log_loss": 0.6770037586805492,
+            "accuracy": 0.5607843137254902,
+            "brier": 0.24207311186337566,
+            "log_loss": 0.6770900323024373,
             "reliability": [
               {
                 "lower": 0.5,
                 "upper": 0.6,
-                "n": 457,
-                "mean_probability": 0.5384462852007853,
-                "observed_win_rate": 0.5426695842450766
+                "n": 458,
+                "mean_probability": 0.5383923323084621,
+                "observed_win_rate": 0.5414847161572053
               },
               {
                 "lower": 0.6,
@@ -3345,45 +3345,45 @@
           "season_stats": "league-goals-1.0.0",
           "final_combined": "league-goals-1.0.0"
         },
-        "verified_games": 92,
-        "matched_games": 92,
+        "verified_games": 97,
+        "matched_games": 97,
         "excluded_from_comparison": 0,
         "coverage": {
-          "season_stats": 92,
-          "final_combined": 92
+          "season_stats": 97,
+          "final_combined": 97
         },
         "first_start": "2026-09-12T13:30:00+00:00",
-        "last_start": "2026-12-18T19:30:00+00:00",
+        "last_start": "2026-12-19T17:30:00+00:00",
         "scores": [
           {
             "model": "final_combined",
             "version": "league-goals-1.0.0",
-            "n": 92,
-            "correct": 51,
-            "accuracy": 0.5543478260869565,
-            "brier": 0.5961497665129313,
-            "log_loss": 0.9976313136812412,
+            "n": 97,
+            "correct": 54,
+            "accuracy": 0.5567010309278351,
+            "brier": 0.5968989039463436,
+            "log_loss": 0.9989042990578338,
             "reliability": [
               {
                 "lower": 0,
                 "upper": 0.5,
-                "n": 39,
-                "mean_probability": 0.43181911805040774,
-                "observed_win_rate": 0.46153846153846156
+                "n": 41,
+                "mean_probability": 0.4324929185993766,
+                "observed_win_rate": 0.4634146341463415
               },
               {
                 "lower": 0.5,
                 "upper": 0.6,
-                "n": 25,
-                "mean_probability": 0.5455215407332985,
-                "observed_win_rate": 0.64
+                "n": 26,
+                "mean_probability": 0.5446321805493374,
+                "observed_win_rate": 0.6538461538461539
               },
               {
                 "lower": 0.6,
                 "upper": 0.7,
-                "n": 17,
-                "mean_probability": 0.6375563151266999,
-                "observed_win_rate": 0.5882352941176471
+                "n": 19,
+                "mean_probability": 0.6375685784216291,
+                "observed_win_rate": 0.5789473684210527
               },
               {
                 "lower": 0.7,
@@ -3400,7 +3400,7 @@
                 "observed_win_rate": 0.75
               }
             ],
-            "confident_games": 18,
+            "confident_games": 19,
             "confident_misses": 6,
             "miss_examples": [
               {
@@ -3435,32 +3435,32 @@
           {
             "model": "season_stats",
             "version": "league-goals-1.0.0",
-            "n": 92,
-            "correct": 51,
-            "accuracy": 0.5543478260869565,
-            "brier": 0.5961497665129313,
-            "log_loss": 0.9976313136812412,
+            "n": 97,
+            "correct": 54,
+            "accuracy": 0.5567010309278351,
+            "brier": 0.5968989039463436,
+            "log_loss": 0.9989042990578338,
             "reliability": [
               {
                 "lower": 0,
                 "upper": 0.5,
-                "n": 39,
-                "mean_probability": 0.43181911805040774,
-                "observed_win_rate": 0.46153846153846156
+                "n": 41,
+                "mean_probability": 0.4324929185993766,
+                "observed_win_rate": 0.4634146341463415
               },
               {
                 "lower": 0.5,
                 "upper": 0.6,
-                "n": 25,
-                "mean_probability": 0.5455215407332985,
-                "observed_win_rate": 0.64
+                "n": 26,
+                "mean_probability": 0.5446321805493374,
+                "observed_win_rate": 0.6538461538461539
               },
               {
                 "lower": 0.6,
                 "upper": 0.7,
-                "n": 17,
-                "mean_probability": 0.6375563151266999,
-                "observed_win_rate": 0.5882352941176471
+                "n": 19,
+                "mean_probability": 0.6375685784216291,
+                "observed_win_rate": 0.5789473684210527
               },
               {
                 "lower": 0.7,
@@ -3477,7 +3477,7 @@
                 "observed_win_rate": 0.75
               }
             ],
-            "confident_games": 18,
+            "confident_games": 19,
             "confident_misses": 6,
             "miss_examples": [
               {
@@ -3676,7 +3676,7 @@
   "probability_calibration": {
     "version": "winner-calibration-1",
     "market": "moneyline",
-    "as_of": "2026-12-19T16:33:43.761342+00:00",
+    "as_of": "2026-12-19T20:54:19.973484+00:00",
     "training_games_required": 100,
     "evaluation_games_required": 100,
     "evaluation_days_required": 20,
@@ -3992,22 +3992,22 @@
         "source_version": "league-goals-1.0.0",
         "status_at_last_capture": "shadow_evaluation",
         "active_at_last_capture": false,
-        "training_games": 509,
+        "training_games": 510,
         "evidence": {
-          "evaluation_games": 366,
+          "evaluation_games": 367,
           "evaluation_days": 59,
           "passed": false,
           "required_games": 100,
           "required_days": 20,
-          "brier": 0.24506015402905118,
-          "log_loss": 0.6829578043067951,
-          "raw_brier": 0.24148882865995247,
-          "raw_log_loss": 0.6759334722092729,
-          "accuracy": 0.5382513661202186,
-          "raw_accuracy": 0.5737704918032787,
+          "brier": 0.2450593141546278,
+          "log_loss": 0.6829569673257059,
+          "raw_brier": 0.24154996137308846,
+          "raw_log_loss": 0.6760562782954695,
+          "accuracy": 0.5395095367847411,
+          "raw_accuracy": 0.5722070844686649,
           "paired_daily_upper_bounds": [
-            0.007904703845637835,
-            0.01607573297064837
+            0.007871372617173182,
+            0.016008936298880155
           ]
         }
       },
@@ -4017,22 +4017,22 @@
         "source_version": "league-goals-1.0.0",
         "status_at_last_capture": "shadow_evaluation",
         "active_at_last_capture": false,
-        "training_games": 509,
+        "training_games": 510,
         "evidence": {
-          "evaluation_games": 366,
+          "evaluation_games": 367,
           "evaluation_days": 59,
           "passed": false,
           "required_games": 100,
           "required_days": 20,
-          "brier": 0.24506015402905118,
-          "log_loss": 0.6829578043067951,
-          "raw_brier": 0.24148882865995247,
-          "raw_log_loss": 0.6759334722092729,
-          "accuracy": 0.5382513661202186,
-          "raw_accuracy": 0.5737704918032787,
+          "brier": 0.2450593141546278,
+          "log_loss": 0.6829569673257059,
+          "raw_brier": 0.24154996137308846,
+          "raw_log_loss": 0.6760562782954695,
+          "accuracy": 0.5395095367847411,
+          "raw_accuracy": 0.5722070844686649,
           "paired_daily_upper_bounds": [
-            0.007904703845637835,
-            0.01607573297064837
+            0.007871372617173182,
+            0.016008936298880155
           ]
         }
       },
@@ -4042,7 +4042,7 @@
         "source_version": "league-goals-1.0.0",
         "status_at_last_capture": "collecting_training_data",
         "active_at_last_capture": false,
-        "training_games": 92,
+        "training_games": 97,
         "evidence": {
           "evaluation_games": 0,
           "evaluation_days": 0,
@@ -4057,7 +4057,7 @@
         "source_version": "league-goals-1.0.0",
         "status_at_last_capture": "collecting_training_data",
         "active_at_last_capture": false,
-        "training_games": 92,
+        "training_games": 97,
         "evidence": {
           "evaluation_games": 0,
           "evaluation_days": 0,
